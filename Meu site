@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofertas Imperdíveis</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #0a74da;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .card h3 {
+      font-size: 18px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #28a745;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>🔥 Ofertas Imperdíveis</h1>
+  <p>Os melhores produtos com desconto</p>
+</header><div class="container">  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Produto 1">
+    <h3>Produto 1</h3>
+    <p>Descrição rápida do produto.</p>
+    <a href="SEU_LINK_AFILIADO_AQUI" class="btn" target="_blank">Comprar Agora</a>
+  </div>  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Produto 2">
+    <h3>Produto 2</h3>
+    <p>Descrição rápida do produto.</p>
+    <a href="SEU_LINK_AFILIADO_AQUI" class="btn" target="_blank">Comprar Agora</a>
+  </div>  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Produto 3">
+    <h3>Produto 3</h3>
+    <p>Descrição rápida do produto.</p>
+    <a href="SEU_LINK_AFILIADO_AQUI" class="btn" target="_blank">Comprar Agora</a>
+  </div></div></body>
+</html>
